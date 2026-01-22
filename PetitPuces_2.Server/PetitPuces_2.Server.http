@@ -1,0 +1,6 @@
+@PetitPuces_2.Server_HostAddress = http://localhost:5138
+
+GET {{PetitPuces_2.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

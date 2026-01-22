@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:57112",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\Abacus\\source\\repos\\PetitPuces_2\\PetitPuces_2.Server\\..\\petitpuces_2.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

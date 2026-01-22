@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="petitpuces_2.client/petitpuces_2.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="PetitPuces_2.Server/PetitPuces_2.Server.csproj" />
+</Solution>
